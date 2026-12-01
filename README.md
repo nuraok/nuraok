@@ -1,16 +1,18 @@
-## Hi there 👋
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+    <th></th>
+  <tr>
+    <td width="1000">
+      <div align="center">
+    <img src="https://skillicons.dev/icons?i=html,git,js,css,vscode,github&theme=dark" >
+</div>
+    </td>
+  </tr>
+  <tr>
+    <td width="" height="" align="right">
+      <img src="rounded-image.png" width="" height="300" alt="Banner">
+    </td>
+  </tr>
+</table>
 
-
-**nuraok/nuraok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<img src="https://github.com" width="120" />
 
