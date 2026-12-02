@@ -11,7 +11,7 @@
 <!-- Linha 2: Perfil e informações -->
 <tr>
 
-<td width="27%" valign="middle">
+<td width=30%" valign="middle">
 
 <!-- WakaTime -->
 
@@ -28,28 +28,19 @@ alt="Foto de Perfil"
 width="100%"
 />
 
-<!-- TikTok -->
-<a href="https://www.tiktok.com/@nuraokheinrich" target="_blank">
-<img
-src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok"
-alt="TikTok"
-width="100%"
-/>
-</a>
-
 </td>
 
 <td colspan="2" width="73%" valign="top">
 
-<img src="myName.svg" alt="Nuraok Heinrich" width="400">
+<img src="myName.svg" alt="Nuraok Heinrich" width="500">
 
 <br>
 
-<h3>What I kinda know:</h3>
+<h2>What I kinda know:</h2>
 
 <img src="https://skillicons.dev/icons?i=html,git,js,css,vscode,tailwind,github" height="35">
 
-<h3>What I'm learnin', or I should be lernin' shortly:</h3>
+<h2>What I'm learnin', or will be learnin' shortly:</h2>
 
 <img src="https://skillicons.dev/icons?i=gamemakerstudio,robloxstudio,cs,unity,lua" height="35">
 
@@ -63,7 +54,7 @@ width="100%"
 
 <h2>&nbsp; Hi there! <img src="hi-cat.gif" width="40"> all good?</h2>
 
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> 
 <tr>
 
 <!-- Spotify -->
@@ -74,7 +65,7 @@ width="100%"
 <img
 src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zlsa36xm673cxtjwpepd4qszxe&cover_image=true&theme=spotify-embed&show_offline=false&background_color=161b22&interchange=true&profanity=false&hide_remaster=false&bar_color=244147&bar_color_cover=true&mode=dark"
 alt="Spotify"
-height="100"
+height="163"
 />
 
 </a>
@@ -87,8 +78,16 @@ height="100"
 <img
 src="https://streak-stats.demolab.com?user=nuraok&hide_total_contributions=true&hide_longest_streak=true&card_width=170&card_height=170&background=161b22&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=ffffff&currStreakNum=ffffff&dates=8b949e"
 alt="Current GitHub Streak"
-width="100"
+width="163"
 />
+<!-- TikTok -->
+<a href="https://www.tiktok.com/@nuraokheinrich" target="_blank">
+<img
+src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok"
+alt="TikTok"
+width="100%"
+/>
+</a>
 
 </td>
 
@@ -122,3 +121,5 @@ width="100%"
 </tr>
 
 </table>
+
+<h6>Nothing yet 😔✌️</h6>
