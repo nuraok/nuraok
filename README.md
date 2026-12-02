@@ -11,10 +11,9 @@
 <!-- Linha 2: Perfil e informações -->
 <tr>
 
-<td width=30%" valign="middle">
+<td width="30%" valign="middle">
 
 <!-- WakaTime -->
-
 <img
 src="https://github-readme-stats.vercel.app/api/wakatime?username=nuraokheinrich&layout=compact&bg_color=161b22&hide_border=true&title_color=ffffff&text_color=c9d1d9"
 alt=""
@@ -54,7 +53,7 @@ width="100%"
 
 <h2>&nbsp; Hi there! <img src="hi-cat.gif" width="40"> all good?</h2>
 
-<table border="0" cellpadding="0" cellspacing="0" width="100%"> 
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
 <tr>
 
 <!-- Spotify -->
@@ -65,22 +64,22 @@ width="100%"
 <img
 src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zlsa36xm673cxtjwpepd4qszxe&cover_image=true&theme=spotify-embed&show_offline=false&background_color=161b22&interchange=true&profanity=false&hide_remaster=false&bar_color=244147&bar_color_cover=true&mode=dark"
 alt="Spotify"
-height="163"
+height="135"
 />
 
 </a>
 
 </td>
 
-<!-- GitHub Streak: somente sequência atual -->
+<!-- GitHub Streak + TikTok -->
 <td valign="middle" align="center">
 
 <img
-src="https://streak-stats.demolab.com?user=nuraok&hide_total_contributions=true&hide_longest_streak=true&card_width=170&card_height=170&background=161b22&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=ffffff&currStreakNum=ffffff&dates=8b949e"
+src="https://streak-stats.demolab.com?user=nuraok&hide_total_contributions=true&hide_longest_streak=true&card_width=140&card_height=140&background=161b22&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=ffffff&currStreakNum=ffffff&dates=8b949e"
 alt="Current GitHub Streak"
-width="163"
+width="135"
 />
-<!-- TikTok -->
+
 <a href="https://www.tiktok.com/@nuraokheinrich" target="_blank">
 <img
 src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok"
@@ -96,13 +95,14 @@ width="100%"
 
 </td>
 
-<!-- Foca: altura da linha dos cards -->
+<!-- Foca -->
 <td width="25%" valign="middle" align="center">
 
 <img
 src="banner.jpg"
 alt="Foca"
 width="100%"
+height="430"
 />
 
 </td>
