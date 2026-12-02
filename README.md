@@ -1,41 +1,124 @@
+
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
+
 <!-- Linha 1: Banner superior -->
 <tr>
 <td colspan="3" align="center" valign="middle">
-<img src="hbanner.jpg" align="absmiddle" width="100%" />
+<img src="hbanner.jpg" width="100%" />
 </td>
 </tr>
-<!-- Linha 2: Foto (18%) + Nome e Skills clicáveis (82%) -->
+
+<!-- Linha 2: Perfil e informações -->
 <tr>
-<td width="18%" align="left" valign="top">
-<img src="https://github.com/nuraok.png" alt="Foto de Perfil" width="100%" />
-</td>
-<td colspan="2" width="82%" valign="middle">
-<img src="myName.svg" alt="Nuraok Heinrich" width="400" /><br />
-<details><summary><img src="https://skillicons.dev/icons?i=html&theme=light" height="40" /></summary><sub><b>HTML5</b></sub></details>
-<details><summary><img src="https://skillicons.dev/icons?i=git&theme=light" height="40" /></summary><sub><b>Git</b></sub></details>
-<details><summary><img src="https://skillicons.dev/icons?i=js&theme=light" height="40" /></summary><sub><b>JavaScript</b></sub></details>
-<details><summary><img src="https://skillicons.dev/icons?i=css&theme=light" height="40" /></summary><sub><b>CSS3</b></sub></details>
-<details><summary><img src="https://skillicons.dev/icons?i=vscode&theme=light" height="40" /></summary><sub><b>VS Code</b></sub></details>
-<details><summary><img src="https://skillicons.dev/icons?i=tailwind&theme=light" height="40" /></summary><sub><b>Tailwind</b></sub></details>
-<details><summary><img src="https://skillicons.dev/icons?i=github&theme=light" height="40" /></summary><sub><b>GitHub</b></sub></details>
-</td>
-</tr>
-<!-- Linha 3: Banner do TikTok na esquerda (75%) + Banner na direita (25%) -->
-<tr>
-<td colspan="2" width="75%" align="center" valign="middle">
-<div align="center">
-<a href="https://www.tiktok.com/@nuraok" target="_blank">
-<img src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok" alt="TikTok" height="35" />
+
+<td width="27%" valign="middle">
+
+<!-- WakaTime -->
+
+<img
+src="https://github-readme-stats.vercel.app/api/wakatime?username=nuraokheinrich&layout=compact&bg_color=161b22&hide_border=true&title_color=ffffff&text_color=c9d1d9"
+alt=""
+width="100%"
+/>
+
+<!-- Foto de perfil -->
+<img
+src="https://github.com/nuraok.png"
+alt="Foto de Perfil"
+width="100%"
+/>
+
+<!-- TikTok -->
+<a href="https://www.tiktok.com/@nuraokheinrich" target="_blank">
+<img
+src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok"
+alt="TikTok"
+width="100%"
+/>
 </a>
-</div>
+
 </td>
-<td rowspan="2" align="right" width="25%" valign="middle">
-<img src="banner.jpg" alt="Banner" width="100%" />
+
+<td colspan="2" width="73%" valign="top">
+
+<img src="myName.svg" alt="Nuraok Heinrich" width="400">
+
+<br>
+
+<h3>What I kinda know:</h3>
+
+<img src="https://skillicons.dev/icons?i=html,git,js,css,vscode,tailwind,github" height="35">
+
+<h3>What I'm learnin', or I should be lernin' shortly:</h3>
+
+<img src="https://skillicons.dev/icons?i=gamemakerstudio,robloxstudio,cs,unity,lua" height="35">
+
 </td>
 </tr>
-<!-- Linha 4: Footer liso na parte esquerda -->
-<tr height="50">
-<td colspan="2" width="75%">&nbsp;</td>
+
+<!-- Linha 3: Spotify + Streak + Foca -->
+<tr>
+
+<td colspan="2" width="75%" valign="top">
+
+<h2>&nbsp; Hi there! <img src="hi-cat.gif" width="40"> all good?</h2>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+
+<!-- Spotify -->
+<td valign="middle">
+
+<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31zlsa36xm673cxtjwpepd4qszxe&redirect=true" target="_blank">
+
+<img
+src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zlsa36xm673cxtjwpepd4qszxe&cover_image=true&theme=spotify-embed&show_offline=false&background_color=161b22&interchange=true&profanity=false&hide_remaster=false&bar_color=244147&bar_color_cover=true&mode=dark"
+alt="Spotify"
+height="100"
+/>
+
+</a>
+
+</td>
+
+<!-- GitHub Streak: somente sequência atual -->
+<td valign="middle" align="center">
+
+<img
+src="https://streak-stats.demolab.com?user=nuraok&hide_total_contributions=true&hide_longest_streak=true&card_width=170&card_height=170&background=161b22&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=ffffff&currStreakNum=ffffff&dates=8b949e"
+alt="Current GitHub Streak"
+width="100"
+/>
+
+</td>
+
 </tr>
+</table>
+
+</td>
+
+<!-- Foca: altura da linha dos cards -->
+<td width="25%" valign="middle" align="center">
+
+<img
+src="banner.jpg"
+alt="Foca"
+width="100%"
+/>
+
+</td>
+
+</tr>
+
+<!-- Linha 4: Footer ocupando toda a largura -->
+<tr height="30">
+
+<td colspan="3" width="100%" valign="middle" bgcolor="#161b22">
+
+&nbsp;<img src="text.svg" height="12">
+
+</td>
+
+</tr>
+
 </table>
