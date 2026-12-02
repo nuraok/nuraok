@@ -2,7 +2,7 @@
 <!-- Linha 1: Banner superior -->
 <tr>
 <td colspan="3" align="center" valign="middle">
-<img src="tbanner.jpg" align="absmiddle" width="100%" />
+<img src="hbanner.jpg" align="absmiddle" width="100%" />
 </td>
 </tr>
 <!-- Linha 2: Foto (18%) + Nome e Skills clicáveis (82%) -->
