@@ -57,7 +57,7 @@ width="100%"
 <tr>
 
 <!-- Coluna 1: Spotify e Discord -->
-<td width="65%" valign="middle">
+<td width="40%" valign="middle">
 
 <!-- Spotify -->
 <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31zlsa36xm673cxtjwpepd4qszxe&redirect=true" target="_blank">
