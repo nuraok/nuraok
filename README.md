@@ -49,7 +49,7 @@ width="100%"
 <!-- Linha 3: Spotify + Discord + Streak + Foca -->
 <tr>
 
-<td colspan="2" width="75%" valign="top">
+<td colspan="2" width="60%" valign="top">
 
 <h2>&nbsp; Hi there! <img src="hi-cat.gif" width="40"> all good?</h2>
 
