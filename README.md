@@ -6,8 +6,7 @@
 </tr>
 <tr>
 <td width="30%" valign="middle">
-<img src="[https://vercel.app](https://github-stats-extended.vercel.app/api/wakatime?username=f3c0a772-abd3-43b3-abce-1d51665a1c34&layout=compact&bg_color=161b22&hide_border=true&title_color=ffffff&text_color=c9d1d9
-)" alt="WakaTime Stats" width="100%" />
+<img src="https://github-stats-extended.vercel.app/api/wakatime?username=f3c0a772-abd3-43b3-abce-1d51665a1c34&layout=compact&bg_color=161b22&hide_border=true&title_color=ffffff&text_color=c9d1d9" alt="WakaTime Stats" width="100%" />
 <img src="https://github.com/nuraok.png" alt="Foto de Perfil" width="100%" />
 </td>
 <td colspan="2" width="70%" valign="top">
