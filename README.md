@@ -73,10 +73,15 @@ width="100%"
 <br>
 
 <!-- Discord Activity -->
+<a href="https://discord.com/users/1135292074216927433" target="_blank">
+
 <img
-  src="https://lanyard.cnrad.dev/api/1135292074216927433?v=1"
-  width="100%"
+src="https://lanyard.cnrad.dev/api/1135292074216927433?theme=dark&bg=161b22&borderRadius=10px&showDisplayName=true&hideTag=true&hideDiscrim=true"
+width="100%"
 />
+
+</a>
+
 
 </td>
 
