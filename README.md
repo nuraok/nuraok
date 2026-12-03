@@ -46,7 +46,7 @@ width="100%"
 </td>
 </tr>
 
-<!-- Linha 3: Spotify + Streak + Foca -->
+<!-- Linha 3: Spotify + Discord + Streak + Foca -->
 <tr>
 
 <td colspan="2" width="75%" valign="top">
@@ -56,36 +56,51 @@ width="100%"
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
 <tr>
 
-<!-- Spotify -->
-<td valign="middle">
+<!-- Coluna 1: Spotify e Discord -->
+<td width="65%" valign="middle">
 
+<!-- Spotify -->
 <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31zlsa36xm673cxtjwpepd4qszxe&redirect=true" target="_blank">
 
 <img
 src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zlsa36xm673cxtjwpepd4qszxe&cover_image=true&theme=spotify-embed&show_offline=false&background_color=161b22&interchange=true&profanity=false&hide_remaster=false&bar_color=244147&bar_color_cover=true&mode=dark"
 alt="Spotify"
-height="135"
+width="100%"
 />
 
 </a>
 
+<br>
+
+<!-- Discord Activity -->
+<img
+  src="https://lanyard.cnrad.dev/api/1135292074216927433?v=1"
+  width="100%"
+/>
+
 </td>
 
-<!-- GitHub Streak + TikTok -->
-<td valign="middle" align="center">
+<!-- Coluna 2: GitHub Streak e TikTok -->
+<td width="35%" valign="middle" align="center">
 
+<!-- GitHub Streak -->
 <img
 src="https://streak-stats.demolab.com?user=nuraok&hide_total_contributions=true&hide_longest_streak=true&card_width=140&card_height=140&background=161b22&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=ffffff&currStreakNum=ffffff&dates=8b949e"
 alt="Current GitHub Streak"
 width="135"
 />
 
+<br>
+
+<!-- TikTok -->
 <a href="https://www.tiktok.com/@nuraokheinrich" target="_blank">
+
 <img
 src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok"
 alt="TikTok"
 width="100%"
 />
+
 </a>
 
 </td>
@@ -102,7 +117,7 @@ width="100%"
 src="banner.jpg"
 alt="Foca"
 width="100%"
-height="430"
+height="100%"
 />
 
 </td>
