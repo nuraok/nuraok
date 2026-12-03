@@ -116,7 +116,7 @@ width="100%"
 </td>
 
 <!-- Foca -->
-<td width="25%" valign="middle" align="center">
+<td width="40%" valign="middle" align="center">
 
 <img
 src="banner.jpg"
