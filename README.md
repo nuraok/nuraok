@@ -86,7 +86,7 @@ width="100%"
 </td>
 
 <!-- Coluna 2: GitHub Streak e TikTok -->
-<td width="35%" valign="middle" align="center">
+<td width="10%" valign="middle" align="center">
 
 <!-- GitHub Streak -->
 <img
