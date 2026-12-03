@@ -124,6 +124,12 @@ alt="Foca"
 width="100%"
 height="100%"
 />
+<img
+src="banner2.jpg"
+alt="Foca"
+width="100%"
+height="100%"
+/>
 
 </td>
 
